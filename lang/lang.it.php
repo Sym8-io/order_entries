@@ -1,40 +1,37 @@
 <?php
 
-	$about = array(
-		'name' => 'Italiano',
-		'author' => array(
-			'name' => 'Simone Economo',
-			'email' => 'my.ekoes@gmail.com',
-			'website' => 'http://lineheight.net',
-		),
-	);
-	
-	
-	/*
-	 * EXTENSION: Order entries
-	 * Localisation strings
-	 */
+$about = array(
+    'name' => 'Italiano',
+    'author' => array(
+        'name' => 'Simone Economo',
+        'email' => 'my.ekoes@gmail.com',
+        'website' => 'http://lineheight.net',
+    ),
+);
 
-	$dictionary = array(
+/*
+ * EXTENSION: Order entries
+ * Localisation strings
+ */
 
-		'Entry Order' =>
-		'Ordinamento',
+$dictionary = array(
 
-		'%s Disable sorting of other columns when enabled' =>
-		'%s Disabilita il riordinamento per colonne',
+    'Entry Order' =>
+    'Ordinamento',
 
-		'%s Hide this field on publish page' =>
-		'%s Rendi il campo invisibile nell\'editor delle voci',
+    '%s Disable sorting of other columns when enabled' =>
+    '%s Disabilita il riordinamento per colonne',
 
-		'To filter by ranges, add <code>%s</code> to the beginning of the filter input. Use <code>%s</code> for field name. E.G. <code>%s</code>' =>
-		'Per selezionare un intervallo, aggiungi <code>%s</code> all\'inizio della riga e usa <code>%s</code> per indicare la posizione. Esempio: <code>%s</code>',
+    '%s Hide this field on publish page' =>
+    '%s Rendi il campo invisibile nell\'editor delle voci',
 
-		'Must be a number' =>
-		'Deve essere un numero',
+    'To filter by ranges, add <code>%s</code> to the beginning of the filter input. Use <code>%s</code> for field name. E.G. <code>%s</code>' =>
+    'Per selezionare un intervallo, aggiungi <code>%s</code> all\'inizio della riga e usa <code>%s</code> per indicare la posizione. Esempio: <code>%s</code>',
 
-		'drag to reorder' =>
-		'trascina per riordinare'
+    'Must be a number' =>
+    'Deve essere un numero',
 
-	);
+    'drag to reorder' =>
+    'trascina per riordinare'
 
-?>
+);

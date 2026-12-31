@@ -1,33 +1,33 @@
 <?php
 
-	$about = array(
-		'name' => 'Română',
-		'author' => array(
-			'name' => 'Vlad Ghita',
-			'email' => 'vlad_micutul@yahoo.com',
-			'website' => ''
-		),
-		'release-date' => '2011-02-09'
-	);
+$about = array(
+    'name' => 'Română',
+    'author' => array(
+        'name' => 'Vlad Ghita',
+        'email' => 'vlad_micutul@yahoo.com',
+        'website' => ''
+    ),
+    'release-date' => '2011-02-09'
+);
 
-	/**
-	 * Order Entries
-	 */
-	$dictionary = array(
-	
-		'drag to reorder' =>
-		'trage pentru rearanjare',
+/**
+ * Order Entries
+ */
+$dictionary = array(
 
-		'Entry order saved.' =>
-		'Ordinea înregistrărilor salvată.',
+    'drag to reorder' =>
+    'trage pentru rearanjare',
 
-		'Entry Order' =>
-		false,
+    'Entry order saved.' =>
+    'Ordinea înregistrărilor salvată.',
 
-		'%s Disable sorting of other columns when enabled' =>
-		'%s Când este activată, dezactivează sortarea prin celelalte coloane ',
+    'Entry Order' =>
+    false,
 
-		'%s Hide this field on publish page' =>
-		'%s Ascunde acest câmp pe pagina de publicare',
+    '%s Disable sorting of other columns when enabled' =>
+    '%s Când este activată, dezactivează sortarea prin celelalte coloane ',
 
-	);
+    '%s Hide this field on publish page' =>
+    '%s Ascunde acest câmp pe pagina de publicare',
+
+);
